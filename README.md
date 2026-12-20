@@ -2,6 +2,8 @@
 
 A delivery web application with real-time order updates, built with React.js and TypeScript.
 
+**Live demo:** https://aadityapandiyan.github.io/real-time-delivery-web-app/
+
 ## Features
 - Real-time order status updates
 - Payment processing flow
